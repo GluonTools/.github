@@ -21,8 +21,8 @@ Small tools that run on your own computer, on your own files.
 
 GluonSlides has downloads for Windows, macOS and Linux on its
 [releases page](https://github.com/GluonTools/GluonSlides/releases/latest).
-Musiqiya and Sync Master install with the
-[Automatall](https://github.com/agussomacal/Automatall) manager
-(`automatall install musiqiya`), or on their own with
-[uv](https://docs.astral.sh/uv/), as their READMEs explain. Musiqiya's phone
-app is on [its releases page](https://github.com/GluonTools/musiqiya/releases).
+Musiqiya and Sync Master have a `.deb` for Ubuntu and Debian on theirs
+([Musiqiya](https://github.com/GluonTools/musiqiya/releases/latest),
+[Sync Master](https://github.com/GluonTools/sync-master/releases/latest)), and
+their READMEs explain other ways to install them. Musiqiya's phone app is on the
+same page as its `.deb`.
