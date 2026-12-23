@@ -17,6 +17,10 @@ Small tools that run on your own computer, on your own files.
 | <img src="https://raw.githubusercontent.com/GluonTools/musiqiya/main/icon.svg" alt="" width="32"> | [Musiqiya](https://github.com/GluonTools/musiqiya) | Download music from YouTube as files, listen to it on the computer and the phone, and see what you listen to most |
 | <img src="https://raw.githubusercontent.com/GluonTools/sync-master/main/icon.svg" alt="" width="32"> | [Sync Master](https://github.com/GluonTools/sync-master) | Keep folders in step between your computer and an iPad, a USB stick or an external drive, without a server |
 | <img src="https://raw.githubusercontent.com/GluonTools/footprint-ai/main/icon.svg" alt="" width="32"> | [footprint-ai](https://github.com/GluonTools/footprint-ai) | Count the tokens an AI coding assistant used on a repository, estimate the energy, CO₂ and water behind them, and show it as a badge |
+| 📰 | Personal summarizer<br>*coming soon* | Gather what is new in the places you follow, such as journals and scientific articles, and summarize it, so you can skip the endless scrolling. Later: social media posts, such as Instagram, and recommendations that learn your interests on your own computer |
+| 📷 | Picture picker<br>*coming soon* | Go through the pictures on your computer one by one, keep the ones you like with a swipe, and add tags and comments to search them and group them into albums that can overlap. Later: suggestions of pictures you might like, worked out locally |
+| 📖 | Language reader<br>*coming soon* | Learn a language while you read, in the browser or in a book reader, on the computer and the phone: some words appear in the language you are learning, more of them as you advance, starting from the most frequent. Click a word for its meaning |
+| ✏️ | iPad sketchpad<br>*coming soon* | Draw on the iPad and see it live on your Linux computer, over a direct connection between the two. Later: turn handwritten math into LaTeX, with a model that runs on your own computer and learns your handwriting |
 
 ## Installing
 
